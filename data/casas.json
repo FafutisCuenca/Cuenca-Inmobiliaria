@@ -1,10 +1,11 @@
+
 [
   {
     "id": "INM-0001",
     "folio": "INM-0001",
-    "estado": "Publicada",
+    "estado": "publicada",
     "destacado": true,
-    "titulo": "Casa en Jiutepec, Morelos.",
+    "titulo": "Casa en venta en Jiutepec, Morelos.",
     "precio": 4200000,
     "negociable": true,
     "descripcion": "Este registro es únicamente un ejemplo para mostrar cómo se organiza una propiedad. Sustituye sus datos y fotografías antes de publicar.",
@@ -35,12 +36,12 @@
         "archivo": "img/casas/INM-0001/Casa1_Estancia01.jpg",
         "titulo": "Estancia Principal",
         "principalImpresion": true
-      },
-    ]
+      }
+    ],
     "espacios": []
   },
   {
-    "id": "b55f7e64-26f5-489d-9169-6e73ad71cac1",
+    "id": "INM-0002",
     "folio": "INM-0002",
     "estado": "publicada",
     "destacado": true,
@@ -106,7 +107,7 @@
     ]
   },
   {
-    "id": "635a9c86-ac11-40e1-b8e6-1c140cd5839a",
+    "id": "INM-0003",
     "folio": "INM-0003",
     "estado": "publicada",
     "destacado": true,
