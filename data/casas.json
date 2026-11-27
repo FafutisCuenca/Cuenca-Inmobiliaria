@@ -4,7 +4,7 @@
     "folio": "INM-0001",
     "estado": "Publicada",
     "destacado": true,
-    "titulo": "Casa en Jiutepec, Moreloes.",
+    "titulo": "Casa en Jiutepec, Morelos.",
     "precio": 4200000,
     "negociable": true,
     "descripcion": "Este registro es únicamente un ejemplo para mostrar cómo se organiza una propiedad. Sustituye sus datos y fotografías antes de publicar.",
@@ -21,10 +21,22 @@
     "estacionamientos": 2,
     "niveles": 2,
     "antiguedad": null,
-    "servicios": [],
+    "servicios": [
+      "Cisterna",
+      "Gas estacionario",
+      "Alberca propia en Jardín Interior",
+      "Dos lugares de estacionamiento"
+    ],
     "entorno": [],
-    "portada": "",
-    "fotos": [],
+    "portada": "img/casas/INM-0001/Portada_Casa1.jpg,
+    "portadaTitulo": "Fachada principal",
+    "fotos": [
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Estancia01.jpg",
+        "titulo": "Estancia Principal",
+        "principalImpresion": true
+      },
+    ]
     "espacios": []
   },
   {
