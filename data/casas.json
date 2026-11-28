@@ -5,10 +5,10 @@
     "folio": "INM-0001",
     "estado": "publicada",
     "destacado": true,
-    "titulo": "Casa en venta en Jiutepec, Morelos.",
+    "titulo": "Casa en venta en Fraccionamiento.",
     "precio": 4200000,
     "negociable": true,
-    "descripcion": "Este registro es únicamente un ejemplo para mostrar cómo se organiza una propiedad. Sustituye sus datos y fotografías antes de publicar.",
+    "descripcion": "Hermosa casa en privada de solo 6 casas. Muy cerca de Ex-Hacienda de Cortés. Alberca propia en jardín interior.",
     "estadoUbicacion": "Morelos",
     "municipio": "Jiutepec",
     "colonia": "",
@@ -28,17 +28,91 @@
       "Alberca propia en Jardín Interior",
       "Dos lugares de estacionamiento"
     ],
-    "entorno": [],
+    "entorno": [
+      "Muy cerca de Ex-Hacienda de Cortés y Sumiya",
+      "muy cerca de plazas comerciales y tiendas de autoservicio en la zona."
+    ],
     "portada": "img/casas/INM-0001/Portada_Casa1.JPG",
     "portadaTitulo": "Fachada principal",
     "fotos": [
       {
+        "archivo": "img/casas/INM-0001/Casa1_Estancia03.JPG",
+        "titulo": "Estancia Principal",
+        "principalImpresion": true
+      },
+            {
+        "archivo": "img/casas/INM-0001/Casa1_Estancia02.JPG",
+        "titulo": "Estancia Principal",
+        "principalImpresion": true
+      },
+      {
         "archivo": "img/casas/INM-0001/Casa1_Estancia01.JPG",
         "titulo": "Estancia Principal",
         "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Estancia04.JPG",
+        "titulo": "Estancia Principal",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Cocina01.JPG",
+        "titulo": "Cocina",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_JardinInterior01.JPG",
+        "titulo": "Jardin Interior",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_JardinInterior02.JPG",
+        "titulo": "Jardin Interior",
+        "principalImpresion": true
       }
     ],
-    "espacios": []
+    "espacios": [
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Recamara01.JPG",
+        "titulo": "Recamara",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Recamara02.JPG",
+        "titulo": "Recamara",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Recamara03.JPG",
+        "titulo": "Recamara",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Recamara04.JPG",
+        "titulo": "Recamara",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Recamara05.JPG",
+        "titulo": "Recamara",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Baño01.JPG",
+        "titulo": "Baño",
+        "principalImpresion": true
+      },
+            {
+        "archivo": "img/casas/INM-0001/Casa1_Baño02.JPG",
+        "titulo": "Baño",
+        "principalImpresion": true
+      },
+            {
+        "archivo": "img/casas/INM-0001/Casa1_Baño03.JPG",
+        "titulo": "Baño",
+        "principalImpresion": true
+      }
+    ]
   },
   {
     "id": "INM-0002",
