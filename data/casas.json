@@ -1,4 +1,3 @@
-
 [
   {
     "id": "INM-0001",
@@ -29,8 +28,8 @@
       "Dos lugares de estacionamiento"
     ],
     "entorno": [
-  "Ubicación privilegiada, a pocos minutos de la Ex Hacienda de Cortés y del exclusivo fraccionamiento Sumiya.",
-  "Cercanía a importantes plazas comerciales, centros de servicios y tiendas de autoservicio."
+      "Ubicación privilegiada, a pocos minutos de la Ex Hacienda de Cortés y del exclusivo fraccionamiento Sumiya.",
+      "Cercanía a importantes plazas comerciales, centros de servicios y tiendas de autoservicio."
     ],
     "portada": "img/casas/INM-0001/Portada_Casa1.JPG",
     "portadaTitulo": "Fachada principal de la residencia.",
