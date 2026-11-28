@@ -5,7 +5,7 @@
     "folio": "INM-0001",
     "estado": "publicada",
     "destacado": true,
-    "titulo": "Casa en venta en Fraccionamiento.",
+    "titulo": "Casa en venta en privada residencial, Jiutepec, Morelos.",
     "precio": 4200000,
     "negociable": true,
     "descripcion": "Hermosa casa ubicada en una privada exclusiva de únicamente seis residencias, ideal para quienes buscan tranquilidad y privacidad. A pocos minutos de la Ex Hacienda de Cortés, cuenta con alberca propia y un agradable jardín interior, perfectos para disfrutar y convivir en familia."
@@ -33,7 +33,7 @@
   "Cercanía a importantes plazas comerciales, centros de servicios y tiendas de autoservicio."
     ],
     "portada": "img/casas/INM-0001/Portada_Casa1.JPG",
-    "portadaTitulo": "Fachada principal",
+    "portadaTitulo": "Fachada principal de la residencia.",
     "fotos": [
       {
         "archivo": "img/casas/INM-0001/Casa1_Estancia03.JPG",
@@ -61,18 +61,18 @@
         "principalImpresion": true
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_JardinInterior.JPG",
-        "titulo": "Jardin Interior",
+        "archivo": "img/casas/INM-0001/Casa1_JardinInterior02.JPG",
+        "titulo": "Jardín interior con alberca privada",
         "principalImpresion": true
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_JardinInterior02.JPG",
-        "titulo": "Jardin Interior",
+        "archivo": "img/casas/INM-0001/Casa1_JardinInterior.JPG",
+        "titulo": "Vista del jardín y área recreativa",
         "principalImpresion": true
       },
       {
         "archivo": "img/casas/INM-0001/Casa1_JardinInterior03.JPG",
-        "titulo": "Jardin Interior",
+        "titulo": "Espacios exteriores para disfrutar en familia",
         "principalImpresion": true
       }
     ],
@@ -104,22 +104,22 @@
       },
       {
         "archivo": "img/casas/INM-0001/Casa1_Baño01.JPG",
-        "titulo": "Baño",
+        "titulo": "Instalaciones sanitarias de la casa",
         "principalImpresion": true
       },
       {
         "archivo": "img/casas/INM-0001/Casa1_Baño02.JPG",
-        "titulo": "Baño",
+        "titulo": "Vista complementaria de las instalaciones",
         "principalImpresion": true
       },
       {
         "archivo": "img/casas/INM-0001/Casa1_Baño03.JPG",
-        "titulo": "Baño",
+        "titulo": "Vista adicional de los baños",
         "principalImpresion": true
       },
       {
         "archivo": "img/casas/INM-0001/Casa1_Baño04.JPG",
-        "titulo": "Baño",
+        "titulo": "Detalle de las áreas de baño",
         "principalImpresion": true
       }
     ]
