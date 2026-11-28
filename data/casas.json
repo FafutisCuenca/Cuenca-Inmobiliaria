@@ -4,10 +4,10 @@
     "folio": "INM-0001",
     "estado": "publicada",
     "destacado": true,
-    "titulo": "Casa en venta en privada residencial, Jiutepec, Morelos.",
+    "titulo": "Casa en venta con alberca privada en privada, Jiutepec, Morelos.",
     "precio": 4200000,
     "negociable": true,
-    "descripcion": "Hermosa casa ubicada en una privada exclusiva de únicamente seis residencias, ideal para quienes buscan tranquilidad y privacidad. A pocos minutos de la Ex Hacienda de Cortés, cuenta con alberca propia y un agradable jardín interior, perfectos para disfrutar y convivir en familia.",
+    "descripcion": "Disfruta de la tranquilidad y privacidad que ofrece esta hermosa casa ubicada en una exclusiva privada de solo seis casas, en la zona de Atlacomulco, Jiutepec. Su agradable jardín interior con alberca privada crea un entorno ideal para descansar y compartir momentos en familia. Cuenta con tres recámaras, tres baños completos y medio baño, además de dos lugares de estacionamiento. Su ubicación permite disfrutar de la cercanía a la Ex Hacienda de Cortés, Sumiya y diversos servicios y zonas comerciales.",
     "estadoUbicacion": "Morelos",
     "municipio": "Jiutepec",
     "colonia": "Atlacomulco",
@@ -32,7 +32,7 @@
       "Cercanía a importantes plazas comerciales, centros de servicios y tiendas de autoservicio."
     ],
     "portada": "img/casas/INM-0001/Portada_Casa1.JPG",
-    "portadaTitulo": "Fachada principal de la residencia.",
+    "portadaTitulo": "Privacidad, jardín y alberca en una exclusiva privada residencial.",
     "fotos": [
       {
         "archivo": "img/casas/INM-0001/Casa1_Estancia03.JPG",
@@ -128,10 +128,10 @@
     "folio": "INM-0002",
     "estado": "publicada",
     "destacado": true,
-    "titulo": "Residencia estilo colonial mexicano",
+    "titulo": "Amplia residencia de estilo colonial mexicano con estacionamiento para 6 autos.",
     "precio": 10200000,
     "negociable": true,
-   "descripcion": "Amplia y elegante residencia de estilo colonial mexicano, ubicada en una zona de fácil acceso a importantes áreas comerciales y de negocios. Cuenta con 350 m² de construcción distribuidos en tres niveles, con espacios diseñados para brindar comodidad y funcionalidad. Destacan sus detalles arquitectónicos, balcones, fuentes decorativas y estacionamiento cubierto con capacidad para seis vehículos. Su ubicación permite acceder fácilmente a zonas como Polanco, Tecamachalco, Lomas de Chapultepec e Interlomas.",
+    "descripcion": "Elegante residencia de estilo colonial mexicano que combina personalidad arquitectónica, amplitud y funcionalidad. Con 350 m² de construcción distribuidos en tres niveles, ofrece tres recámaras, cuatro baños completos y medio baño. Sus detalles distintivos incluyen balcones en ambos frentes, fuentes decorativas y un amplio estacionamiento cubierto con capacidad para seis vehículos. Ubicada en la colonia General Manuel Ávila Camacho, cuenta con conexión a importantes zonas comerciales y de negocios, como Tecamachalco, Polanco, Interlomas y el entorno del Centro Banamex.",
     "estadoUbicacion": "Estado de México",
     "municipio": "Naucalpan",
     "colonia": "General Manuel Ávila Camacho",
@@ -158,7 +158,7 @@
   "Conectividad hacia las zonas comerciales de Toreo e Interlomas."
 ],
     "portada": "img/casas/INM-0002/Fachada-Principal.jpeg",
-    "portadaTitulo": "Fachada principal",
+    "portadaTitulo": "Residencia de estilo colonial mexicano con carácter y personalidad.",
     "fotos": [
       {
         "archivo": "img/casas/INM-0002/Estancia-Sala.jpeg",
@@ -194,7 +194,7 @@
     "folio": "INM-0003",
     "estado": "publicada",
     "destacado": true,
-    "titulo": "Cabaña",
+    "titulo": "Cabaña equipada con jacuzzi y amplios espacios en Huauchinango, Puebla.",
     "precio": 4000000,
     "negociable": true,
     "descripcion": "Acogedora cabaña ideal para disfrutar de fines de semana y escapadas de descanso. Cuenta con encantadores acabados de estilo mexicano, se encuentra en excelentes condiciones de funcionamiento y está totalmente equipada y lista para habitarse.",
@@ -222,7 +222,7 @@
       "Cerca del Centro Recreativo \"Campestre Las Truchas\""
     ],
     "portada": "img/casas/INM-0003/Cabañas-006.jpeg",
-    "portadaTitulo": "Fachada principal",
+    "portadaTitulo": "Un refugio de descanso con estilo mexicano y espacios para compartir.",
     "fotos": [
       {
         "archivo": "img/casas/INM-0003/Cabañas-005.jpeg",
