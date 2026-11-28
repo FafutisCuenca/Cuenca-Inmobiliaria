@@ -77,49 +77,49 @@
     ],
     "espacios": [
       {
-        "archivo": "img/casas/INM-0001/Casa1_Recamara01.JPG",
-        "titulo": "Recamara",
-        "principalImpresion": true
+        "nombre": "Recámara", 
+        "descripcion": "Recamara",
+        "foto": "img/casas/INM-0001/Casa1_Recamara01.JPG"
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_Recamara02.JPG",
-        "titulo": "Recamara",
-        "principalImpresion": true
+        "nombre": "Recámara", 
+        "descripcion": "Recamara",
+        "foto": "img/casas/INM-0001/Casa1_Recamara02.JPG"
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_Recamara03.JPG",
-        "titulo": "Recamara",
-        "principalImpresion": true
+        "nombre": "Recámara", 
+        "descripcion": "Recamara",
+        "foto": "img/casas/INM-0001/Casa1_Recamara03.JPG"
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_Recamara04.JPG",
-        "titulo": "Recamara",
-        "principalImpresion": true
+        "nombre": "Recámara", 
+        "descripcion": "Recamara",
+        "foto": "img/casas/INM-0001/Casa1_Recamara04.JPG"
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_Recamara05.JPG",
-        "titulo": "Recamara",
-        "principalImpresion": true
+        "nombre": "Recámara",
+        "descripcion": "Recamara",
+        "foto": "img/casas/INM-0001/Casa1_Recamara05.JPG"
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_Baño01.JPG",
-        "titulo": "Instalaciones sanitarias de la casa",
-        "principalImpresion": true
+        "nombre": "Baños", 
+        "descripcion": "Instalaciones sanitarias de la casa",
+        "foto": "img/casas/INM-0001/Casa1_Baño01.JPG"
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_Baño02.JPG",
-        "titulo": "Vista complementaria de las instalaciones",
-        "principalImpresion": true
+        "nombre": "Baños", 
+        "descripcion": "Vista complementaria de las instalaciones",
+        "foto": "img/casas/INM-0001/Casa1_Baño02.JPG"
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_Baño03.JPG",
-        "titulo": "Vista adicional de los baños",
-        "principalImpresion": true
+        "nombre": "Baños", 
+        "descripcion": "Vista adicional de los baños",
+        "foto": "img/casas/INM-0001/Casa1_Baño03.JPG"
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_Baño04.JPG",
-        "titulo": "Detalle de las áreas de baño",
-        "principalImpresion": true
+        "nombre": "Baños", 
+        "descripcion": "Detalle de las áreas de baño",
+        "foto": "img/casas/INM-0001/Casa1_Baño04.JPG"
       }
     ]
   },
