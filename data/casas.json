@@ -21,12 +21,12 @@
     "estacionamientos": 2,
     "niveles": 2,
     "antiguedad": null,
-    "servicios": [
-      "Cisterna",
-      "Gas estacionario",
-      "Alberca propia en Jardín Interior",
-      "Dos lugares de estacionamiento"
-    ],
+"servicios": [
+  "Cisterna para almacenamiento de agua.",
+  "Instalación de gas estacionario.",
+  "Alberca privada en el jardín interior.",
+  "Dos lugares de estacionamiento."
+],
     "entorno": [
       "Ubicación privilegiada, a pocos minutos de la Ex Hacienda de Cortés y del exclusivo fraccionamiento Sumiya.",
       "Cercanía a importantes plazas comerciales, centros de servicios y tiendas de autoservicio."
