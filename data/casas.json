@@ -128,10 +128,10 @@
     "folio": "INM-0002",
     "estado": "publicada",
     "destacado": true,
-    "titulo": "Casa en venta",
+    "titulo": "Residencia estilo colonial mexicano",
     "precio": 10200000,
     "negociable": true,
-    "descripcion": "Hermosa casa estilo colonial mexicano, cerca de Polanco, Tecamachalco, Lomas de Chapultepec e Interlomas. ",
+   "descripcion": "Amplia y elegante residencia de estilo colonial mexicano, ubicada en una zona de fácil acceso a importantes áreas comerciales y de negocios. Cuenta con 350 m² de construcción distribuidos en tres niveles, con espacios diseñados para brindar comodidad y funcionalidad. Destacan sus detalles arquitectónicos, balcones, fuentes decorativas y estacionamiento cubierto con capacidad para seis vehículos. Su ubicación permite acceder fácilmente a zonas como Polanco, Tecamachalco, Lomas de Chapultepec e Interlomas.",
     "estadoUbicacion": "Estado de México",
     "municipio": "Naucalpan",
     "colonia": "General Manuel Ávila Camacho",
@@ -145,17 +145,17 @@
     "estacionamientos": 6,
     "niveles": 3,
     "antiguedad": 22,
-    "servicios": [
+"servicios": [
   "Cisterna para almacenamiento de agua.",
   "Instalación de gas estacionario.",
-  "Balcones al frente y en la parte posterior de la propiedad.",
+  "Balcones en la fachada principal y en la parte posterior de la residencia.",
   "Fuentes decorativas en la fachada y en el balcón interior.",
-  "Sistema de acceso eléctrico al estacionamiento con doble mecanismo de apertura."
-  ],
-   "entorno": [
-  "Excelente ubicación, con fácil acceso al Centro Banamex y al Hipódromo de las Américas.",
-  "Cercanía a importantes plazas comerciales, tiendas departamentales y centros de autoservicio en las zonas de Polanco y Tecamachalco.",
-  "Fácil acceso a las zonas comerciales de Toreo e Interlomas."
+  "Acceso eléctrico al estacionamiento con doble mecanismo de apertura."
+],
+"entorno": [
+  "Ubicación estratégica con acceso al Centro Banamex y al Hipódromo de las Américas.",
+  "Cercanía a importantes zonas comerciales, tiendas departamentales y centros de autoservicio de Polanco y Tecamachalco.",
+  "Conectividad hacia las zonas comerciales de Toreo e Interlomas."
 ],
     "portada": "img/casas/INM-0002/Fachada-Principal.jpeg",
     "portadaTitulo": "Fachada principal",
@@ -178,15 +178,15 @@
     ],
     "espacios": [
       {
-        "nombre": "Estacionamiento",
-        "descripcion": "Estacionamiento hasta para 6 autos en área cubierta.",
+        "nombre": "Estacionamiento cubierto",
+        "descripcion": "Amplio espacio cubierto con capacidad para estacionar hasta seis vehículos.",
         "foto": "img/casas/INM-0002/Estacionamiento-Sotano.jpeg"
       },
-      {
-        "nombre": "Cocina",
-        "descripcion": "Vista de la cocina, espacio de fregadero y lavavajilla (incluida)",
-        "foto": "img/casas/INM-0002/Cocina-Fregadero-Lavavajillas.jpeg"
-      }
+  {
+    "nombre": "Cocina equipada",
+    "descripcion": "Cocina con área de fregadero y lavavajillas incluido, diseñada para brindar funcionalidad y comodidad en las actividades cotidianas.",
+    "foto": "img/casas/INM-0002/Cocina-Fregadero-Lavavajillas.jpeg"
+  }
     ]
   },
   {
