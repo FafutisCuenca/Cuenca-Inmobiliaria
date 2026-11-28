@@ -151,14 +151,12 @@
   "Balcones al frente y en la parte posterior de la propiedad.",
   "Fuentes decorativas en la fachada y en el balcón interior.",
   "Sistema de acceso eléctrico al estacionamiento con doble mecanismo de apertura."
-]
-    ],
+  ],
    "entorno": [
   "Excelente ubicación, con fácil acceso al Centro Banamex y al Hipódromo de las Américas.",
   "Cercanía a importantes plazas comerciales, tiendas departamentales y centros de autoservicio en las zonas de Polanco y Tecamachalco.",
   "Fácil acceso a las zonas comerciales de Toreo e Interlomas."
-]
-    ],
+],
     "portada": "img/casas/INM-0002/Fachada-Principal.jpeg",
     "portadaTitulo": "Fachada principal",
     "fotos": [
@@ -199,7 +197,7 @@
     "titulo": "Cabaña",
     "precio": 4000000,
     "negociable": true,
-    "descripcion": "Acogedora cabaña ideal para disfrutar de fines de semana y escapadas de descanso. Cuenta con encantadores acabados de estilo mexicano, se encuentra en excelentes condiciones de funcionamiento y está totalmente equipada y lista para habitarse."
+    "descripcion": "Acogedora cabaña ideal para disfrutar de fines de semana y escapadas de descanso. Cuenta con encantadores acabados de estilo mexicano, se encuentra en excelentes condiciones de funcionamiento y está totalmente equipada y lista para habitarse.",
     "estadoUbicacion": "Puebla",
     "municipio": "Huachinango",
     "colonia": "Antonio Amador Quintero",
