@@ -8,12 +8,12 @@
     "titulo": "Casa en venta en Fraccionamiento.",
     "precio": 4200000,
     "negociable": true,
-    "descripcion": "Hermosa casa en privada de solo 6 casas. Muy cerca de Ex-Hacienda de Cortés. Alberca propia en jardín interior.",
+    "descripcion": "Hermosa casa ubicada en una privada exclusiva de únicamente seis residencias, ideal para quienes buscan tranquilidad y privacidad. A pocos minutos de la Ex Hacienda de Cortés, cuenta con alberca propia y un agradable jardín interior, perfectos para disfrutar y convivir en familia."
     "estadoUbicacion": "Morelos",
     "municipio": "Jiutepec",
-    "colonia": "",
-    "cp": "",
-    "direccion": "",
+    "colonia": "Atlacomulco",
+    "cp": "62560",
+    "direccion": "Ave. Par Vial",
     "terreno": 0,
     "construccion": 0,
     "recamaras": 3,
@@ -29,8 +29,8 @@
       "Dos lugares de estacionamiento"
     ],
     "entorno": [
-      "Muy cerca de Ex-Hacienda de Cortés y Sumiya",
-      "muy cerca de plazas comerciales y tiendas de autoservicio en la zona."
+  "Ubicación privilegiada, a pocos minutos de la Ex Hacienda de Cortés y del exclusivo fraccionamiento Sumiya.",
+  "Cercanía a importantes plazas comerciales, centros de servicios y tiendas de autoservicio."
     ],
     "portada": "img/casas/INM-0001/Portada_Casa1.JPG",
     "portadaTitulo": "Fachada principal",
@@ -147,16 +147,18 @@
     "niveles": 3,
     "antiguedad": 22,
     "servicios": [
-      "Cisterna",
-      "Gas estacionario",
-      "balcones al frente y atrás",
-      "fuentes en fachada y balcon interior",
-      "cuenta con doble mecanismo electrico de acceso a estacionamiento."
+  "Cisterna para almacenamiento de agua.",
+  "Instalación de gas estacionario.",
+  "Balcones al frente y en la parte posterior de la propiedad.",
+  "Fuentes decorativas en la fachada y en el balcón interior.",
+  "Sistema de acceso eléctrico al estacionamiento con doble mecanismo de apertura."
+]
     ],
-    "entorno": [
-      "Muy cerca de Centro Banamex e Hipodromo de las Americas",
-      "muy cerac de plazas comerciales y tiendas departamentales / autoservicio en la zona de Polanco",
-      "Toreo e Interlomas."
+   "entorno": [
+  "Excelente ubicación, con fácil acceso al Centro Banamex y al Hipódromo de las Américas.",
+  "Cercanía a importantes plazas comerciales, tiendas departamentales y centros de autoservicio en las zonas de Polanco y Tecamachalco.",
+  "Fácil acceso a las zonas comerciales de Toreo e Interlomas."
+]
     ],
     "portada": "img/casas/INM-0002/Fachada-Principal.jpeg",
     "portadaTitulo": "Fachada principal",
@@ -198,7 +200,7 @@
     "titulo": "Cabaña",
     "precio": 4000000,
     "negociable": true,
-    "descripcion": "Linda Cabaña para fines de semana, en excelentes estado de funcionamiento, con acabados estilo mexicano, totalmente funcional y lista para habitarse.",
+    "descripcion": "Acogedora cabaña ideal para disfrutar de fines de semana y escapadas de descanso. Cuenta con encantadores acabados de estilo mexicano, se encuentra en excelentes condiciones de funcionamiento y está totalmente equipada y lista para habitarse."
     "estadoUbicacion": "Puebla",
     "municipio": "Huachinango",
     "colonia": "Antonio Amador Quintero",
