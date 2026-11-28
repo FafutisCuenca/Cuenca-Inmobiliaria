@@ -61,12 +61,17 @@
         "principalImpresion": true
       },
       {
-        "archivo": "img/casas/INM-0001/Casa1_JardinInterior01.JPG",
+        "archivo": "img/casas/INM-0001/Casa1_JardinInterior.JPG",
         "titulo": "Jardin Interior",
         "principalImpresion": true
       },
       {
         "archivo": "img/casas/INM-0001/Casa1_JardinInterior02.JPG",
+        "titulo": "Jardin Interior",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_JardinInterior03.JPG",
         "titulo": "Jardin Interior",
         "principalImpresion": true
       }
@@ -102,13 +107,18 @@
         "titulo": "Baño",
         "principalImpresion": true
       },
-            {
+      {
         "archivo": "img/casas/INM-0001/Casa1_Baño02.JPG",
         "titulo": "Baño",
         "principalImpresion": true
       },
-            {
+      {
         "archivo": "img/casas/INM-0001/Casa1_Baño03.JPG",
+        "titulo": "Baño",
+        "principalImpresion": true
+      },
+      {
+        "archivo": "img/casas/INM-0001/Casa1_Baño04.JPG",
         "titulo": "Baño",
         "principalImpresion": true
       }
